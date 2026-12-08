@@ -1,0 +1,17 @@
+# Sample SSH config template. Replace the placeholders with your own values.
+Host soc-core
+    HostName SOCIP
+    User ubuntu
+    IdentityFile ~/.ssh/YOUR-KEY.pem
+
+Host victim
+    HostName 172.31.34.59
+    User ubuntu
+    IdentityFile ~/.ssh/YOUR-KEY.pem
+    ProxyJump soc-core
+
+Host attacker
+    HostName 172.31.34.38
+    User ubuntu
+    IdentityFile ~/.ssh/YOUR-KEY.pem
+    ProxyJump soc-core

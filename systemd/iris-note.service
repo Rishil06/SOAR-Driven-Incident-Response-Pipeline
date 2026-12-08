@@ -1,0 +1,10 @@
+[Unit]
+Description=IRIS note writer
+After=network.target docker.service
+[Service]
+User=ubuntu
+EnvironmentFile=/etc/iris-note.env
+ExecStart=/usr/bin/python3 /home/ubuntu/velociraptor/iris_note.py
+Restart=always
+[Install]
+WantedBy=multi-user.target

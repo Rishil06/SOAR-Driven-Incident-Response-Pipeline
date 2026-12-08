@@ -1,0 +1,14 @@
+[Unit]
+Description=Velociraptor Collect Wrapper
+After=network-online.target velociraptor-server.service
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/velociraptor
+ExecStart=/home/ubuntu/velociraptor/venv/bin/python collect_wrapper.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

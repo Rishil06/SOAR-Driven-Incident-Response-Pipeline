@@ -1,0 +1,10 @@
+[Unit]
+Description=Forward Suricata alerts to Shuffle
+After=suricata.service network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/alert-forwarder.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

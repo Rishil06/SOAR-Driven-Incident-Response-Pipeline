@@ -1,0 +1,13 @@
+/var/log/suricata/eve.json /var/log/suricata/stats.log {
+    su suricata suricata
+    daily
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    sharedscripts
+    postrotate
+        /usr/bin/pkill -USR2 suricata || true
+    endscript
+}

@@ -1,0 +1,17 @@
+# Secrets - never commit
+*.pem
+*.token
+wrapper.token
+server.config.yaml
+client.config.yaml
+api.config.yaml
+*.env
+iris-note.env
+*.key
+# Raw Shuffle exports (only network_alert_triage.json is allowed)
+Network Alert Triage*.json
+*_raw.json
+# Misc
+*.log
+.DS_Store
+Thumbs.db
