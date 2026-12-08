@@ -1,5 +1,7 @@
 ﻿# Incident Report: Network Scan Detected (Case 13)
 
+**Project:** SOAR-Driven Incident Response Pipeline: Automated Triage & Evidence Collection
+
 ## Summary
 Suricata detected a possible nmap scan from the attacker host against the victim-sensor. The pipeline scored the alert HIGH, opened an IRIS case, and after analyst approval collected forensic evidence from the victim-sensor and attached the collection ID to the case.
 
@@ -45,3 +47,4 @@ The alert came from a lab nmap run, so this is a true positive by design. The ev
 - Add more detection patterns beyond sid 2024364
 - Set case severity from the alert score instead of a fixed High
 - Add a containment step with approval
+

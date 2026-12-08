@@ -1,5 +1,7 @@
 ﻿# Architecture
 
+**Project:** SOAR-Driven Incident Response Pipeline: Automated Triage & Evidence Collection
+
 ```mermaid
 flowchart TD
     subgraph ATT["attacker 172.31.34.38"]
@@ -28,3 +30,4 @@ flowchart TD
     SH -->|"Http 3: POST /note"| N
     N -->|"flow ID note"| IR
 ```
+
