@@ -1,6 +1,9 @@
 # Sample SSH config template. Replace the placeholders with your own values.
 Host soc-core
     HostName SOCIP
+    LocalForward 3443 localhost:3443
+    LocalForward 8443 localhost:443
+    LocalForward 8889 localhost:8889
     User ubuntu
     IdentityFile ~/.ssh/YOUR-KEY.pem
 
