@@ -1,4 +1,4 @@
-﻿# SOAR-Driven Incident Response Pipeline: Automated Triage & Evidence Collection
+# SOAR-Driven Incident Response Pipeline: Automated Triage & Evidence Collection
 
 A small, fully free SOAR lab on AWS EC2 (Mumbai). A network scan is detected, scored, turned into a case, and after analyst approval the pipeline collects forensic evidence and writes a note back into the case.
 
@@ -15,6 +15,8 @@ Suricata, Zeek, Shuffle, DFIR-IRIS, Velociraptor v0.77.4, AWS EC2 (ap-south-1a),
 7. Http 3 calls iris-note (:9101), which writes the Velociraptor flow ID into the IRIS case as a note (folder "Evidence Collection").
 
 See docs/architecture.md for the diagram and screenshots/ for a real run (case 13).
+
+![Architecture](docs/architecture.png)
 
 ## Hosts
 - soc-core: Shuffle, DFIR-IRIS, Velociraptor server, collect-wrapper, iris-note
