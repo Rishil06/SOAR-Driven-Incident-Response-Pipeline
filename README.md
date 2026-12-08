@@ -44,6 +44,6 @@ See docs/architecture.md for the diagram and screenshots/ for a real run (case 1
 - The Shuffle approval form link fails; approval is done through the api_continue URL with curl.
 - Case severity is hardcoded to High.
 - No containment or response actions.
-- Only one detection pattern is covered (nmap scan, sid 2024364).
+- Only the nmap scan (sid 2024364) was tested end to end. T1071 and T1190 mappings exist in the forwarder but were not tested.
 - collect-wrapper and iris-note listen on 0.0.0.0. This is safe only because the security group allows traffic from inside the group.
 - Secrets (IRIS API key, wrapper token, Velociraptor configs) are kept off the repo and loaded from files or environment on the server.
